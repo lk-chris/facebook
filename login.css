@@ -1,0 +1,129 @@
+p{
+    font-family: SFProDisplay-Regular, Helvetica, Arial, sans-serif;
+    font-size: 24px;
+}
+strong:hover{
+    text-decoration: underline;
+}
+body{
+    margin-left: 40px;
+    background-color: rgb(242, 244, 247);
+}
+.login{
+    display: flex;
+    column-gap: 180px;
+    margin-top: 130px;
+}
+.facebook-logo{
+    height: 106px;
+    margin-bottom: -15px;
+}
+.facebook-logo-div{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    width: 420px;
+    margin-top: 80px;
+    margin-left: 50px;
+}
+.facebook-line{
+    display: inline-block;
+    margin-top: 0;
+    margin-left: 28px;
+    width: 370px;
+}
+.login-form{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    align-items: center;
+    box-shadow: 1px 1px 10px rgba(0,0,0,0.28);
+    border-radius: 6px;
+    background-color: white;
+    padding: 5px;
+}
+.address-field{
+    height: 46px;
+    font-size: 16px;
+    width: 360px;
+    margin-top: 22px;
+    border-color: rgb(221, 223, 226);;
+    border-radius: 6px;
+    border-style: solid;
+    padding-left: 14px;
+    border-width: 1px;
+}
+.password-field{
+    height: 46px;
+    font-size: 16px;
+    width: 360px;
+    margin-top: 18px;
+    border-color: rgb(221, 223, 226);;
+    border-radius: 6px;
+    border-style: solid;
+    padding-left: 14px;
+    border-width: 1px;
+}
+.login-button{
+    width: 380px;
+    height: 46px;
+    margin-top: 22px;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 20px;
+    color: white;
+    background-color: rgb(8, 102, 255);
+    border-color: #0866ff;
+    border-style: solid;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 12px;
+}
+.login-button:hover{
+    opacity: 0.9;
+}
+.login-button:active{
+    opacity: 0.6;
+}
+input{
+    border: 1px solid ;
+    border-color: #0866ff;
+}
+.forgot-password{
+    font-size: 14px;
+    color: #0866ff;
+    cursor: pointer;
+}
+.forgot-password:hover{
+    text-decoration: underline;
+}
+.divider{
+    background-color: rgba(211,211,211,0.6);
+    width: 330px;
+    height: 1px;
+    margin-top: 12px;
+}
+.create-account{
+    width: 190px;
+    height: 48px;
+    margin-top: 18px;
+    margin-bottom: 20px;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: white;
+    background-color: #42b72a;
+    border-color: #42b72a;
+    border-style: solid;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.create-account:hover{
+    opacity: 0.9;
+}
+.create-account:active{
+    opacity: 0.6;
+}
+.info{
+    font-size: 12px;
+    margin-left: 70px;
+}
